@@ -23,19 +23,29 @@
         el mismo desarrollador detrás de Linux. 
         Es un sistema de control de versiones que se instala de forma local en tu computadora. Su principal objetivo es permitir a los equipos trabajar de forma eficiente en proyectos de software, 
         controlando los cambios en el código y facilitando la colaboración.
+       <p>
         <ul> 
          <li> <strong>Historial completo y trazabilidad</li></strong>
          <li><strong>Trabajo en ramas</li></strong>
           <li><strong>Desarrollo distribuido</li></strong>
           <li><strong>Recuperación de versiones</li></strong>
         </ul>
+        </p> 
       </p>
       <p> <strong>GitHub</strong> es una plataforma en la nube que almacena y gestiona repositorios Git. 
         Fue fundada en 2008 y adquirida por Microsoft en 2018. 
         Su propósito es simplificar la colaboración entre desarrolladores y mejorar la calidad del software a través 
-        de herramientas como pull requests(petición para revisar y fusionar cambios de código desde una rama o copia del proyecto hacia la rama principal)
-        , gestión de issues ( proceso de identificar, analizar, priorizar y resolver situaciones, fallos o tendencias que afectan —o podrían afectar— a un proyecto, servicio o reputación, con un enfoque tanto reactivo como proactivo)
+        de herramientas como pull requests (petición para revisar y fusionar cambios de código desde una rama o copia del proyecto hacia la rama principal)
+        , gestión de issues (proceso de identificar, analizar, priorizar y resolver situaciones, fallos o tendencias que afectan —o podrían afectar— a un proyecto, servicio o reputación, con un enfoque tanto reactivo como proactivo)
          y automatización de despliegues.</p>
+        <p>
+          <ul>
+            <li><strong> Repositorios remotos</strong></li>
+            <li><strong> Pull requests</strong></li>
+            <li><strong> Gestión de proyectos</strong></li>
+            <li><strong> Integración continua</strong></li>
+          </ul>
+        </p>
       <p>      
         Fue creado para resolver el desorden de trabajar con copias manuales de archivos o enviar versiones sueltas por correo o mensajería, centralizando el historial de cada cambio, quién lo hizo y en qué momento.
       </p>
@@ -44,14 +54,34 @@
     <section class="tarjeta">
       <h2>2. ¿Cómo se usa en trabajos en equipo en la actualidad?</h2>
       <p>
-        En los equipos de desarrollo actuales, GitHub organiza el trabajo sin que las personas se pisen el código entre sí mediante un flujo ordenado:
+       Al hablar del <strong>Git</strong>, los equipos de desarrollo trabajan de manera independiente cada uno en su dispositivo, teniendo una ventaja de tiempo 
+       a la hora de crear codigo, tambien dando la ventaja de que cada uno tenga el codigo guardado en su dispositivo si a alguno lo llegase a perder
+       y que nose pisen el codigo, osea,no esten todos en el mismo dispositivo trabajando
+      <p>
+        <ul>
+      <li><strong>Cada integrante tiene una copia completa del proyecto</strong></li>
+      <li><strong>División mediante ramas (branches)</strong>:se mantiene una rama principal estable (como <code>main</code>) y se crean ramas paralelas para nuevas funciones o correcciones.</li>
+      <li><strong>Registro ordenado con commits pequeños y claros:</strong>cada avance se guarda como un punto de control con un mensaje descriptivo que explica qué se modificó.</li>
+      <li><strong>Sincronización e integración (merge):</strong> antes de unir una rama a la versión principal, el equipo revisa los cambios propuestos, detecta errores y aprueba la fusión (<code>merge</code>).</li>
+      <li><strong>Limpieza del proyecto con .gitignore:</strong>todo el equipo comparte reglas para excluir archivos temporales, contraseñas o dependencias pesadas, manteniendo el historial liviano y seguro.</li>
+      <li><strong>Seguimiento de tareas:</strong> se combinan repositorios con issues, tableros y automatizaciones para coordinar entregas de forma trazable.</li>
+        </ul>    
       </p>
+    <p>
+      Ahora teniendo en cuenta que <strong>Git</strong> organiza el trabajo dentro de cada computadora, <strong>Github</strong> seria el punto de encuentro 
+      en la nube donde todo el equipo conecta sus copias locales para compartir avances, revisar código y coordinar entregas.
       <ul>
-        <li><strong>Ramas (branches):</strong> se mantiene una rama principal estable (como <code>main</code>) y se crean ramas paralelas para nuevas funciones o correcciones.</li>
-        <li><strong>Commits claros:</strong> cada avance se guarda como un punto de control con un mensaje descriptivo que explica qué se modificó.</li>
-        <li><strong>Pull Requests y revisión de código:</strong> antes de unir una rama a la versión principal, el equipo revisa los cambios propuestos, detecta errores y aprueba la fusión (<code>merge</code>).</li>
-        <li><strong>Seguimiento de tareas:</strong> se combinan repositorios con issues, tableros y automatizaciones para coordinar entregas de forma trazable.</li>
+        <li><strong>Repositorio central compartido:</strong> aloja el código en internet para que todos los integrantes puedan 
+          subir sus cambios (push) y descargar los del resto del equipo (pull o clone) desde cualquier lugar.</li>
+        <li><strong>Pull Requests y revisión de código:</strong> cuando alguien termina una tarea en su rama, abre un Pull Request para proponer 
+          integrarla; el resto del equipo puede leer el código línea por línea, dejar comentarios, pedir ajustes y aprobar la fusión hacia la rama principal.</li>
+        <li><strong>Respaldo y visibilidad del estado real:</strong> al estar en la nube, el proyecto no depende de una sola máquina y todos 
+          ven qué rama está lista, qué cambios se agregaron recientemente y cuál es la versión oficial del equipo.</li>
+        <li><strong>Organización de tareas y automatizaciones:</strong> permite registrar reportes de errores o ideas con Issues, 
+          ordenar pendientes en tableros y ejecutar comprobaciones automáticas cuando se sube o revisa código.</li>
       </ul>
+    </p>
+    En resumen Git maneja el historial y las ramas de cada pc, y Github es la parte donde surge la colaboracion remota , la revisión conjunta y la coordinación centralizada.
     </section>
 
     <section class="tarjeta">
